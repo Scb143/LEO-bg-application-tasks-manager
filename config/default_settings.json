@@ -1,0 +1,14 @@
+{
+  "refresh_interval_sec": 2.5,
+  "minimized_refresh_interval_sec": 8.0,
+  "pause_when_minimized": false,
+  "auto_clean_enabled": false,
+  "cpu_threshold_percent": 85.0,
+  "ram_threshold_percent": 85.0,
+  "sustained_duration_sec": 20,
+  "cooldown_sec": 300,
+  "theme": "dark",
+  "minimize_to_tray": true,
+  "start_minimized": false,
+  "max_history_records": 500
+}
